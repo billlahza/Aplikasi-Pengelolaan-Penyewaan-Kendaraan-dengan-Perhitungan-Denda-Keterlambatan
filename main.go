@@ -85,7 +85,7 @@ func hitungSewa(tarif float64, durasi int) (subtotal, diskonPersen, nominalDisko
 	if durasi >= 3 {
 		diskonPersen = 13
 	} else if durasi >= 7 {
-		diskonPersen = 13
+		diskonPersen = 17
 	} else {
 		diskonPersen = 0
 	}
@@ -157,7 +157,7 @@ func main() {
 	fmt.Printf("Dikembalikan Hari  : ke-%d\n", durasiAktual)
 	if hariTerlambat > 0 {
 		fmt.Printf("Keterlambatan      : %d hari\n", hariTerlambat)
-		fmt.Printf("Denda Keterlambatan: %s (Rp%.s x %d hari)\n",
+		fmt.Printf("Denda Keterlambatan: %s (%s\n x %d hari)\n",
 			formatRupiah(totalDenda), formatRupiah(kendaraanDipilih.DendaPerHari), hariTerlambat)
 	} else {
 		fmt.Println("Keterlambatan      : 0 hari (Tepat Waktu)")
